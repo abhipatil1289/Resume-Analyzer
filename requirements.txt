@@ -1,0 +1,8 @@
+crewai
+crewai-tools
+streamlit
+groq
+python-dotenv
+pypdf
+crewai[litellm]
+mysql-connector-python
